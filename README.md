@@ -59,8 +59,11 @@ I'm currently building **Kinetic Assist**, a roadside-assistance platform, and e
 ## GitHub at a glance
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AbdulHaseeb2005&show_icons=true&hide_border=true&hide=issues&include_all_commits=true&theme=tokyonight" alt="GitHub stats" height="150">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulHaseeb2005&layout=compact&hide_border=true&hide=html,css&langs_count=8&theme=tokyonight" alt="Top languages" height="150">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdulHaseeb2005&theme=github_dark_dimmed" alt="GitHub profile summary" width="640">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=AbdulHaseeb2005&theme=tokyonight&hide_border=true" alt="GitHub streak" width="480">
 </p>
 
 ---
