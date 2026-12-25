@@ -31,17 +31,8 @@ I'm currently building **Kinetic Assist**, a roadside-assistance platform, and e
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## Featured project — Kinetic Assist
 
-<a href="https://github.com/AbdulHaseeb2005/kinetic-assist">
-  <img src="https://raw.githubusercontent.com/AbdulHaseeb2005/kinetic-assist/main/documentation/verification/customer-tracking.png" alt="Kinetic Assist — customer request tracking" width="640">
-</a>
 
-**[Kinetic Assist](https://github.com/AbdulHaseeb2005/kinetic-assist)** is a roadside-assistance platform connecting customers, service providers and admins.
-
-- **Android app** — Java, Material 3, Retrofit, OpenStreetMap (osmdroid)
-- **Backend** — Spring Boot 3, Spring Security + JWT, PostgreSQL, JUnit tests
-- **Deploy** — Docker Compose, Render blueprint, seeded demo data
 
 [Explore the repository →](https://github.com/AbdulHaseeb2005/kinetic-assist)
 
