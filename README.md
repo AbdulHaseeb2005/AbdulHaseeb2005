@@ -14,7 +14,7 @@
 
 I'm a Computer Science student who learns by building. I like taking an idea end to end — native Android apps in Java, Spring Boot APIs with PostgreSQL, and React + TypeScript interfaces — and making it work in the real world.
 
-I'm currently building **Kinetic Assist**, a roadside-assistance platform, and exploring **machine learning** alongside web development. I'm always open to collaborating on interesting projects.
+I'm currently building apps and exploring **machine learning** alongside web development. I'm always open to collaborating on interesting projects.
 
 ## Tech stack
 
